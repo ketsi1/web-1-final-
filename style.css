@@ -1,0 +1,221 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: #f9f9f9;
+  overflow-x: auto;
+}
+
+/* Header/Navbar */
+header {
+  position: absolute; 
+  width: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  z-index: 10;
+  color: #fff;
+}
+
+header h2 {
+  font-size: 1.2rem;
+}
+
+.naver-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.naver-link a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+#naver-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#naver-icon i {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.bg-img {
+  height: 100vh;
+  background: url("bg.svg") no-repeat center 7%/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 1.5rem;
+  position: relative;
+}
+
+.bg-img::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+}
+
+.bg-img h1,
+.bg-img .btn-shop {
+  position: relative;
+  z-index: 2;
+}
+
+.bg-img h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.btn-shop {
+  display: inline-block;
+  background: transparent;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px dashed white;
+  border-radius: 40px;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Section headings */
+.products h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+/* Card */
+.T-shirt {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.T-shirt:hover {
+  transform: translateY(-5px);
+}
+
+.T-shirt img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover; /* keeps proportion, no distortion */
+}
+
+.T-shirt p {
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #000;
+}
+
+.T-shirt span {
+  color: #888;
+}
+
+/* Shop All button */
+.bt {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-align: center;
+}
+
+.bt:hover {
+  background: #000;
+}
+
+/* Footer */
+.cont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;              
+  padding: 20px;
+  color: #fff;
+  background-color: #524343;
+}
+
+/* ---------- Responsive breakpoints ---------- */
+@media screen and (min-width: 768px) {
+  .bg-img {
+    padding: 0 4rem;
+    align-items: flex-start;
+  }
+
+  .bg-img h1 {
+    font-size: 3.5rem;
+    text-align: left;
+  }
+
+  .btn-shop {
+    font-size: 1rem;
+    padding: 1rem 2rem;
+  }
+
+  header h2 {
+    font-size: 1.5rem;
+  }
+
+  .naver-link a {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .bg-img h1 {
+    font-size: 4.5rem;
+  }
+
+  .btn-shop {
+    font-size: 1.2rem;
+    padding: 1.2rem 2.5rem;
+  }
+  a {
+    color:#fff;
+  }
+
+  #naver-icon i {
+    font-size: 1.4rem;
+  }
+}

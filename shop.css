@@ -1,0 +1,176 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+/* Container (mobile-first: column) */
+.container {
+  display: flex;
+  flex-direction: row; /* stack sidebar and products on small screens */
+  gap: 20px;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 100%; /* full width on mobile */
+  padding: 15px;
+  background: #f8f8f8;
+  color: #000;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+  /* Scrollable sidebar */
+  max-height: 400px;     /* adjust as needed */
+  overflow-y: auto;      /* vertical scroll */
+}
+
+/* Products area */
+.products {
+  flex: 1;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+
+.T-shirt:hover {
+  transform: translateY(-5px);
+}
+
+.T-shirt img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* keeps all images square */
+  object-fit: cover;     /* fills space neatly */
+  border-radius: 10px;
+}
+/* Cards */
+.T-shirt {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.T-shirt p {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+.T-shirt span {
+  color: #888;
+}
+
+/* Shop All button */
+.bt {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-align: center;
+}
+.bt:hover {
+  background: #000;
+}
+
+/* Footer */
+.cont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  color: #fff;
+  background-color: #524343;
+}
+
+/* Header/Navbar */
+.h {
+  background-color: #000;
+}
+.naver-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.naver-link a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem;
+}
+#naver-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+#naver-icon i {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+header {
+  position: sticky; /* better for usability than absolute */
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  z-index: 10;
+}
+header h2 {
+  font-size: 1.2rem;
+  color: white;
+}
+
+/* --- Larger screens: sidebar on left --- */
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;  /* side by side */
+    align-items: flex-start;
+  }
+
+  .sidebar {
+    width: 220px; /* fixed width */
+    flex-shrink: 0;
+  }
+  a{
+    color:#fff;
+  }
+
+  
+}
+xxxxxx
+/* Products section wrapper */
+.products {
+  flex: 1;               /* take remaining space beside sidebar */
+  min-width: 0;          /* prevents flexbox squish */
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+
+
+
+
